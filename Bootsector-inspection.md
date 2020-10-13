@@ -1,7 +1,7 @@
 Here is the disas of the `bootloader.bin` file, obtained by using:
 `objdump -D -Mintel,i8086 -b binary -m i386 bootloader.bin > bootloader.disas`.
 
-This is very neat because we can see exactly how the bootloader code maps into the 512 bytes we have
+This is very neat because we can see exactly how the bootloader code maps into the 512 bytes we have available for the boot sector.
 
 _Note: In the sections where strings are defined, the disassembler does not know this and treats them as actual instructions. For those sections, I had to_
 _do some editing in order to show how the string is actually laid out in memory._
