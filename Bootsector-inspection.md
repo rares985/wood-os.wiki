@@ -22,8 +22,17 @@ Taking a look at contents of memory at address `f0`:
   f8:	64 20 65 72          	and    BYTE PTR fs:[di+0x72],ah
   fc:	72 6f                	jb     0x16d
   fe:	72 21                	jb     0x121
+ 100:	00 
+ 101:   bb 26 7d             	add    BYTE PTR [bp+di+0x7d26],bh		mov bx, MSG_LOAD_KERNEL		(load_kernel)
 ```
 Note that if we take the string `Disk read error` and convert each of the characters to its ASCII Code in hexadecimal, we would be getting the following:
+
+```
+44 69 73 6b  20  72 65 61 64  20  65 72 72 6f 72  00 
+D  i  s  k       r  e  a  d       e  r  r  o  r   0
+```
+This is stored in our memory from `f0` to `101`, this is exactly our string. The disassembler does not know this, and treats it as instructions, which is why we are seeing the seemingly random instructions in the 3rd column.
+ 
 
 ```
 
