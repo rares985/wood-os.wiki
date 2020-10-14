@@ -300,3 +300,6 @@ Linear address Range        Real-Mode (Segment:Offset) Address Range            
 0x00100000 - 0xFEBFFFFF                                                                Free extended memory
 0xFEC00000 - 0xFFFFFFFF                                                                Motherboard BIOS, PnP NVRAM, ACPI
 ```
+
+# Other useful resources
+You can also find a very well drawn memory map [here](https://www.cs.cmu.edu/~410-s07/p4/p4-boot.pdf)
