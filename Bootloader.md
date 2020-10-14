@@ -1,0 +1,1 @@
+How the bootloader is implemented and what a bootloader should do
