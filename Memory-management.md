@@ -1,0 +1,1 @@
+# How the memory manager is implemented
