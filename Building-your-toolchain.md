@@ -1,3 +1,5 @@
+Besides what is specified here, you might need to install other things as well. Check the link at the end in order to find out what you should install
+
 # NASM (Assembler)
 ```
 sudo apt-get install nasm
