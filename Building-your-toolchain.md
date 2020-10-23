@@ -1,5 +1,12 @@
+# NASM (Assembler)
 ```
-sudo apt-get install nasm qemu
+sudo apt-get install nasm
+```
+
+# Emulators
+```
+sudo apt-get install qemu bochs bochs-x
+```
 
 # Binutils
 ```
