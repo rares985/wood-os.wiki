@@ -6,6 +6,13 @@ sudo apt-get install nasm
 sudo apt-get install qemu bochs bochs-x
 sudo apt-get install build-essential bison flex libgmp3-dev libmpc-dev libmpfr-dev texinfo libcloog-isl-dev libisl-dev
 ```
+
+# Environment variables
+```
+export PREFIX="/usr/local/i386elfgcc"
+export TARGET=i386-elf
+export PATH="$PREFIX/bin:$PATH"
+```
 # Binutils
 ```
 mkdir /tmp/src
