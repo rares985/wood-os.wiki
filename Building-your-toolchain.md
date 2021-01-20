@@ -2,8 +2,9 @@ Besides what is specified here, you might need to install other things as well. 
 
 # Dependencies
 ```
-sudo apt-get install nasm # assembler
-sudo apt-get install qemu bochs bochs-x # emulators
+sudo apt-get install nasm
+sudo apt-get install qemu bochs bochs-x
+sudo apt-get install build-essential bison flex libgmp3-dev libmpc-dev libmpfr-dev texinfo libcloog-isl-dev libisl-dev
 ```
 # Binutils
 ```
