@@ -1,15 +1,10 @@
 Besides what is specified here, you might need to install other things as well. Check the link at the end in order to find out what you should install
 
-# NASM (Assembler)
+# Dependencies
 ```
-sudo apt-get install nasm
+sudo apt-get install nasm # assembler
+sudo apt-get install qemu bochs bochs-x # emulators
 ```
-
-# Emulators
-```
-sudo apt-get install qemu bochs bochs-x
-```
-
 # Binutils
 ```
 mkdir /tmp/src
